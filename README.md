@@ -3,10 +3,7 @@
 **Project:** CareLink Guardian Portal  
 **Subtitle:** Healthcare Operations & Family Care Management Platform  
 **Version:** 1.1.0  
-**Prepared By:** Lakshara Anand V V  
-**Register Number:** RA2411003050128  
-**Project Supervisor:** Dr. Rahmath Nisha  
-**Academic Year:** 2026–2027  
+**Developer:** Kurinji Eswar J A  
 
 ---
 
@@ -16,8 +13,7 @@
 | :--- | :--- |
 | **Document Version** | 1.1.0 |
 | **Last Updated** | 2026-07-04 |
-| **Prepared By** | Lakshara Anand V V |
-| **Reviewed By** | Dr. Rahmath Nisha |
+| **Developer** | Kurinji Eswar J A |
 | **Project** | CareLink Guardian Portal |
 | **Document Type** | Repository README / Landing Page |
 
@@ -28,7 +24,7 @@
 - [2. Badges](#2-badges)
 - [3. Table of Contents](#3-table-of-contents)
 - [4. Project Status](#4-project-status)
-- [5. Author](#5-author)
+- [5. Developer](#5-developer)
 - [6. Project Description](#6-project-description)
 - [7. Repository Overview](#7-repository-overview)
 - [8. Problem Statement](#8-problem-statement)
@@ -93,7 +89,6 @@ The index of all 25 sections is defined in the [Table of Contents](#table-of-con
 | Metric | Current Status |
 | :--- | :--- |
 | **Development Phase** | Completed (Production-Ready Frontend Dashboard Shell) |
-| **Academic Target** | B.Tech Capstone Project (Academic Year 2026–2027) |
 | **Live Demonstration** | [https://carelink.kuralarawebflux.com](https://carelink.kuralarawebflux.com) |
 | **Validation Base** | Renaissance Trust, Ammapet, Salem (Community Connect) |
 | **Compilation Shell** | Next.js 15 (App Router, Turbopack) |
@@ -101,17 +96,11 @@ The index of all 25 sections is defined in the [Table of Contents](#table-of-con
 
 ---
 
-# 5. Author
+# 5. Developer
 
-| Academic Attribute | Details |
+| Attribute | Details |
 | :--- | :--- |
-| **Student Name** | Lakshara Anand V V |
-| **Register Number** | RA2411003050128 |
-| **Degree Program** | Bachelor of Technology (B.Tech) |
-| **Department** | Computer Science and Engineering |
-| **Institution** | SRM Institute of Science and Technology, Tiruchirappalli Campus |
-| **Academic Year** | 2026–2027 |
-| **Project Supervisor** | Dr. Rahmath Nisha (Assistant Professor) |
+| **Developer Name** | Kurinji Eswar J A |
 
 ---
 
@@ -119,15 +108,15 @@ The index of all 25 sections is defined in the [Table of Contents](#table-of-con
 
 CareLink Guardian Portal is a modern, client-side Progressive Web Application (PWA) designed to improve operational coordination in residential eldercare facilities. The platform bridges the communication gap in senior living environments by integrating facility administrators, clinical caregivers, and family members (guardians) into a unified, role-isolated web interface. 
 
-To maintain operational continuity during network disruptions, the portal incorporates localized caching and queuing mechanisms. Clinical task logs, vitals records, and resident profiles are managed in browser thread memory (React Context), serialized to LocalStorage, and prepared for cloud synchronization using a structured client database schema (IndexedDB). While the frontend functions independently as an academic project with pre-populated datasets, its integration services client is structured to connect with remote cloud gateways, such as the WelfareSync Engine backend.
+To maintain operational continuity during network disruptions, the portal incorporates localized caching and queuing mechanisms. Clinical task logs, vitals records, and resident profiles are managed in browser thread memory (React Context), serialized to LocalStorage, and prepared for cloud synchronization using a structured client database schema (IndexedDB). While the frontend functions independently with pre-populated datasets, its integration services client is structured to connect with remote cloud gateways, such as the WelfareSync Engine backend.
 
 ---
 
 # 7. Repository Overview
 
 This repository holds the complete source code, development configurations, design blueprints, and validation assets for the CareLink Guardian Portal:
-*   **Purpose of the Repository:** Serve as the definitive codebase, design baseline, and academic portfolio for the B.Tech project submission, detailing modern web engineering practices.
-*   **Intended Audience:** Academic evaluators reviewing capstone deliverables, students studying Progressive Web App design, software developers seeking to integrate IndexedDB/Context persistence, and recruiters assessing technical portfolios.
+*   **Purpose of the Repository:** Serve as the definitive codebase, design baseline, and technical portfolio, detailing modern web engineering practices.
+*   **Intended Audience:** Students studying Progressive Web App design, software developers seeking to integrate IndexedDB/Context persistence, and recruiters assessing technical portfolios.
 *   **Relationship between Project, Documentation, and Implementation:** The code implementation (`src/`) matches the specifications defined in the Software Requirements (SRS) and High-Level/Low-Level designs (`docs/`). System layouts are verified against QA testing logs (`TESTING_REPORT.md`), and the entire process is validated in the community connect reports (`FINAL_PROJECT_REPORT.md`).
 
 ---
@@ -283,7 +272,7 @@ The flowchart below maps the transition from field implementation under the Comm
     Repository Standardization
             │
             ▼
-     Final Academic Submission
+     Final Documentation and Release
             │
             ▼
          GitHub Release
@@ -307,7 +296,7 @@ The flowchart below maps the transition from field implementation under the Comm
 | **20 June 2026** | Community Connect Completion | Successfully completed the Community Connect Programme and received the official completion certificate from Renaissance Trust. |
 | **21–24 June 2026** | Documentation Refinement | Improved project documentation, technical reports, diagrams, and GitHub repository content based on the completed implementation. |
 | **25–28 June 2026** | Software Refinement | Fixed minor UI issues, optimized application performance, improved accessibility, and enhanced user experience. |
-| **29 June–02 July 2026** | Final Repository Preparation | Standardized documentation, completed repository organization, resolved post-deployment software issues, and finalized the project for academic submission and public GitHub release. |
+| **29 June–02 July 2026** | Final Repository Preparation | Standardized documentation, completed repository organization, resolved post-deployment software issues, and finalized the project for public GitHub release. |
 
 ---
 
@@ -317,17 +306,17 @@ The table below catalogs the revision history of the CareLink Guardian Portal re
 
 | Version | Date | Author | Description / Major Milestone Completed |
 | :--- | :--- | :--- | :--- |
-| **v0.1** | 01 June 2026 | Lakshara Anand V V | **Project proposal**: Initial requirements gathering, research on PWA capabilities, and project layout mapping. |
-| **v0.2** | 02 June 2026 | Lakshara Anand V V | **Requirement analysis**: Completion of requirements catalog, functional use cases definition, and initial draft of SRS.md. |
-| **v0.3** | 05 June 2026 | Lakshara Anand V V | **UI Design**: Visual layouts definition, Material Design 3 variables configuration, and CSS token setups in globals.css. |
-| **v0.4** | 07 June 2026 | Lakshara Anand V V | **Core implementation**: Directory structure creation, App Router layout wraps, and React Context auth provider setups. |
-| **v0.5** | 11 June 2026 | Lakshara Anand V V | **Feature completion**: Integrated caregivers tasks check boards, vitals logger forms, and Chart.js reporting charts. |
-| **v0.6** | 15 June 2026 | Lakshara Anand V V | **Testing**: Manual verification runs, browser rendering checks, outbox sync test cases, and initial testing report. |
-| **v1.0** | 20 June 2026 | Lakshara Anand V V | **Community Connect completion**: Field trails validation at Renaissance Trust and receipt of the completion certificate. |
-| **v1.0.1**| 25 June 2026 | Lakshara Anand V V | **Documentation improvements**: Standardized technical logs, detailed sequence charts, and index matrix. |
-| **v1.0.2**| 28 June 2026 | Lakshara Anand V V | **UI improvements**: Enhanced mobile responsive grids, keyboard focus highlights, and form input sanitization checks. |
-| **v1.0.3**| 01 July 2026 | Lakshara Anand V V | **Repository cleanup**: Deleted unused scripts, optimized image asset weights, and finalized project tree. |
-| **v1.1.0**| 02 July 2026 | Lakshara Anand V V | **Final release**: Rebuild static site shells, standardized index tables, and finalized codebase for academic submission. |
+| **v0.1** | 01 June 2026 | Kurinji Eswar J A | **Project proposal**: Initial requirements gathering, research on PWA capabilities, and project layout mapping. |
+| **v0.2** | 02 June 2026 | Kurinji Eswar J A | **Requirement analysis**: Completion of requirements catalog, functional use cases definition, and initial draft of SRS.md. |
+| **v0.3** | 05 June 2026 | Kurinji Eswar J A | **UI Design**: Visual layouts definition, Material Design 3 variables configuration, and CSS token setups in globals.css. |
+| **v0.4** | 07 June 2026 | Kurinji Eswar J A | **Core implementation**: Directory structure creation, App Router layout wraps, and React Context auth provider setups. |
+| **v0.5** | 11 June 2026 | Kurinji Eswar J A | **Feature completion**: Integrated caregivers tasks check boards, vitals logger forms, and Chart.js reporting charts. |
+| **v0.6** | 15 June 2026 | Kurinji Eswar J A | **Testing**: Manual verification runs, browser rendering checks, outbox sync test cases, and initial testing report. |
+| **v1.0** | 20 June 2026 | Kurinji Eswar J A | **Community Connect completion**: Field trails validation at Renaissance Trust and receipt of the completion certificate. |
+| **v1.0.1**| 25 June 2026 | Kurinji Eswar J A | **Documentation improvements**: Standardized technical logs, detailed sequence charts, and index matrix. |
+| **v1.0.2**| 28 June 2026 | Kurinji Eswar J A | **UI improvements**: Enhanced mobile responsive grids, keyboard focus highlights, and form input sanitization checks. |
+| **v1.0.3**| 01 July 2026 | Kurinji Eswar J A | **Repository cleanup**: Deleted unused scripts, optimized image asset weights, and finalized project tree. |
+| **v1.1.0**| 02 July 2026 | Kurinji Eswar J A | **Final release**: Rebuild static site shells, standardized index tables, and finalized codebase for public release. |
 
 ---
 
@@ -488,7 +477,7 @@ The modular workspace layout details files and directories:
 
 ```text
 carelink-guardian-portal/
-├── docs/                             # Academic documentation files
+├── docs/                             # Project documentation files
 │   ├── certificates/                 # Certificate reference directory
 │   │   ├── README.md                 # Community Connect Certificate explanation
 │   │   └── community_connect_certificate.png # Reserved for official certificate image
@@ -542,7 +531,7 @@ The table below catalogs all project documentation files inside the `docs/` fold
 | [ARCHITECTURE_REPORT.md](docs/ARCHITECTURE_REPORT.md) | Summarizes architectural decision records (ADRs) and scaling strategies. | System Architects, Evaluators |
 | [USER_MANUAL.md](docs/USER_MANUAL.md) | User guides and walkthrough actions for Admins, Caregivers, and Guardians. | Care Volunteers, Evaluators |
 | [VIVA_PREPARATION.md](docs/VIVA_PREPARATION.md) | Anticipated defense questions and terminology reference guides. | Student Developer, Evaluators |
-| [FINAL_PROJECT_REPORT.md](docs/FINAL_PROJECT_REPORT.md) | Detailed capstone thesis structured in chapters for graduation review. | Academic Evaluation Panel |
+| [FINAL_PROJECT_REPORT.md](docs/FINAL_PROJECT_REPORT.md) | Detailed project report structured in chapters. | Project Reviewers |
 
 ---
 
@@ -595,9 +584,9 @@ This completion certificate serves as empirical evidence of the project's practi
 
 ---
 
-# 22. Current Academic Scope
+# 22. Current Implementation Scope
 
-As an academic prototype, the application operates under specific technical guidelines:
+The application currently operates under the following technical guidelines:
 *   **Client Context execution**: Operations are processed in-browser. State changes are serialized to browser cache storage.
 *   **Simulated Connections**: The API integration client mimics network checks and latency options. This permits testing without live server configurations.
 *   **Static Seed Data**: Includes static resident profiles and caregiver files to run the prototype upon boot.
@@ -623,8 +612,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 # 25. Acknowledgements
 
-*   **SRM Institute of Science and Technology, Tiruchirappalli Campus**: For providing research facilities and academic support.
-*   **Department of Computer Science and Engineering**: For project guidance.
-*   **Dr. Rahmath Nisha (Project Supervisor)**: For technical reviews, design feedback, and continuous support.
 *   **Renaissance Trust, Ammapet, Salem**: For providing caregiver validation opportunities and issuing the completion certificate.
 *   **The Open Source Community**: For Next.js, React, Tailwind, Framer Motion, and Chart.js documentation files and tools.
