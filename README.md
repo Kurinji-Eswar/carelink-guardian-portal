@@ -89,7 +89,7 @@ The index of all 25 sections is defined in the [Table of Contents](#table-of-con
 | Metric | Current Status |
 | :--- | :--- |
 | **Development Phase** | Completed (Production-Ready Frontend Dashboard Shell) |
-| **Live Demonstration** | [[https://carelink.kuralarawebflux.com](https://carelink.kuralarawebflux.com)] |
+| **Live Demonstration** | [https://carelink.kuralarawebflux.com (https://carelink.kuralarawebflux.com)] |
 | **Validation Base** | Renaissance Trust, Ammapet, Salem (Community Connect) |
 | **Compilation Shell** | Next.js 15 (App Router, Turbopack) |
 | **Client Storage** | IndexedDB version 4 database (`carelink-db`) + LocalStorage state keys |
