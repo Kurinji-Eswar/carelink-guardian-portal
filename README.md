@@ -8,7 +8,7 @@
 
   A role-based web portal for coordinating residential eldercare operations, caregiver activities, and family updates.
 
-  [Live Demo](https://carelink.kuralarawebflux.com)
+  [Live Demo](https://carelink-guardian-portal-one.vercel.app/)
 
 </div>
 
@@ -31,7 +31,7 @@ The application provides tools for resident records, caregiver task tracking, vi
 | Version | 1.1.0 |
 | Application Type | Progressive Web Application |
 | Primary Focus | Healthcare operations and family care coordination |
-| Live Demo | [carelink.kuralarawebflux.com](https://carelink.kuralarawebflux.com) |
+| Live Demo | [carelink-guardian-portal-one.vercel.app](https://carelink-guardian-portal-one.vercel.app/) |
 
 ## Features
 
