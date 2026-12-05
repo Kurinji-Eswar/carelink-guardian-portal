@@ -226,7 +226,7 @@ Potential areas for further development include:
 
 ## License
 
-This project is distributed under the MIT License. See the [`LICENSE`](LICENSE) file for details.
+This project is distributed under the [MIT License](LICENSE). Copyright © 2026 Kurinji Eswar J A.
 
 ## Acknowledgements
 
